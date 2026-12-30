@@ -1,0 +1,7 @@
+=== 3. Adversarial Boundary-Hypothesis Scan (MT-425; Theorem & Lemma Premises) ===
+  [PASS] Boundary b=0.50: E2+b^2=1.608533 < 1.7, G=1.954057 < 2.47, H=7.492606 > 5.76, X^2=0.377762 > 0.23
+  [PASS] Transition b=1.00: E2=0, E2+b^2=1.0 < 1.7, G=1.439229, H=7.830964, X^2=0.439747
+  [PASS] Asymptotic b=25.0: G_free=9.644e-19 (no division by G_free), H=627.677, X^2=0.960400, raw Schur=2091.297 > 0
+  [PASS] Large-a Airy b=2.0, a=100.0: scaled (0.4972, 3.1153) -> Neumann Airy (1.0188, 3.2482), g=56.4058
+  [PASS] Unbounded L^1 convex V(x)=(1-x)^(-1/2) at b=0.51: g=2.698233 > G=1.943633
+ALL BOUNDARY SCANS PASSED

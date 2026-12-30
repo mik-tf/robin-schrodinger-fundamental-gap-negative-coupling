@@ -1,0 +1,11 @@
+✔ [2/8] Built RobinGapNeg.Basic (891ms)
+✔ [4/8] Built RobinGapNeg.Theorems (14s)
+✔ [6/8] Built RobinGapNeg (409ms)
+Build completed successfully (8 jobs).
+'RobinGapNeg.robin_virial_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinGapNeg.robin_free_ceiling_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinGapNeg.robin_sum_rule_compression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinGapNeg.robin_schur_positivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinGapNeg.robin_schur_gap_from_minmax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinGapNeg.robin_convex_chord_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEANCHECKER_OK

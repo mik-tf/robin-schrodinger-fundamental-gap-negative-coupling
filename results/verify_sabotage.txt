@@ -1,0 +1,7 @@
+=== 4. Paired Sabotage Controls (MT-424) ===
+  [PASS] Positive control (unsabotaged b=0.5, a=1.7): accepted
+  [PASS] Sabotage mutant S1 (a=25.0 breaks H-a+d, raw Schur=-255.881 < 0): rejected as expected
+  [PASS] Sabotage mutant S2 (b=0.2 < 0.5 gives E2+b^2=2.0907 > 1.7): rejected as expected
+  [PASS] Sabotage mutant S3 (concave V(x)=-x^2 gives g=0.53083 < G=0.59837): rejected as expected
+  [PASS] Sabotage mutant S4 (overclaimed H > 8.0 at b=0.5 where H=7.4926): rejected as expected
+ALL 4 SABOTAGE CHECKS PASSED

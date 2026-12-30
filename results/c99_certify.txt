@@ -1,0 +1,24 @@
+=== Zero-libm Strict C99 Degree-21+ Taylor Interval Certifier ===
+  [PASS] pi hex enclosure (exact): [0x1.921fb54442d05p+1, 0x1.921fb54442d2fp+1] (approx [3.141592, 3.141593])
+  [PASS] Covered 240 intervals on [0.5, 8.0] (db=0.03125) + tail [8.0, +inf)
+  [PASS] max(E2 + b^2)     <= 0x1.9bc8cf82f1b7bp+0 (outward approx <= 1.608534) < 1.70
+  [PASS] max(G_box)        <= 0x1.ffa1caf77a97dp+0 (outward approx <= 1.998564) < 2.47
+  [PASS] min(H_box)        >= 0x1.db69046d22ce2p+2 (outward approx >= 7.428284) > 5.76
+  [PASS] min(X2_lb)        >= 0x1.25dac0b31c917p-2 (outward approx >= 0.286966) > 0.23
+  [PASS] min(scaled Schur) >= 0x1.25de8bc90bd53p+1 (outward approx >= 2.295853) > 0
+  [PASS] Tail [8.0,+inf): G <= 0x1.34612296ae74fp-14 (outward <= 7.352439e-05), H >= 0x1.093ae191849d3p+6 (outward >= 66.30749), scaled Schur >= 0x1.4a238f5cd3e15p+5 (outward >= 41.26735) > 0
+ALL C99 INTERVAL CERTIFICATES PASSED (ALL b >= 0.5)
+
+=== C99 Paired Sabotage Controls (MT-424) ===
+  [PASS] Positive control (unsabotaged b >= 0.5, a <= 1.7): accepted
+  [PASS] Sabotage mutant M1 (overclaimed slope ceiling a_max = 5.0): rejected as expected
+  [PASS] Sabotage mutant M2 (overclaimed sum-rule bound X^2 > 0.30): rejected as expected
+  [PASS] Sabotage mutant M3 (outside regime b = 0.25 < 0.5): rejected as expected
+  [PASS] Sabotage mutant M4 (overclaimed H > 8.0): rejected as expected
+ALL 4 C99 SABOTAGE CONTROLS PASSED
+
+C99 Compiler Hygiene:
+  FMA=0 (objdump -d FMA lines: O0=0 O1=0 O2=0 O3=0)
+  -O0 == -O2 (SHA-256: 311bbe2510a25f1819a2c75dce23e743ef48e343148eb1fca5ce10dac7e23123)
+  -O0 == -O1 == -O2 == -O3 byte-identical (sabotage SHA-256: 2be724a46f066ceeec1988253164869032c0c77e92c584895dd5555c08a3986d)
+  libm=none (compiled without -lm)

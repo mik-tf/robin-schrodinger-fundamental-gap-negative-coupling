@@ -1,0 +1,8 @@
+import RobinGapNeg
+
+#print axioms RobinGapNeg.robin_virial_identity
+#print axioms RobinGapNeg.robin_free_ceiling_bound
+#print axioms RobinGapNeg.robin_sum_rule_compression
+#print axioms RobinGapNeg.robin_schur_positivity
+#print axioms RobinGapNeg.robin_schur_gap_from_minmax
+#print axioms RobinGapNeg.robin_convex_chord_reduction

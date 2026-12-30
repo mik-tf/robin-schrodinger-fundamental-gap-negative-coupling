@@ -1,0 +1,32 @@
+{
+  "title": "The Fundamental Gap of One-Dimensional Robin Schrödinger Operators with Convex Potentials Across Negative Couplings",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/robin-schrodinger-fundamental-gap-negative-coupling",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>For every real Robin boundary parameter alpha, including the destabilizing negative regime alpha &lt; -1/2 where ground states are strictly log-convex, and every integrable convex potential V on (-1, 1), the fundamental spectral gap lambda_2(V; alpha) - lambda_1(V; alpha) of the symmetric Robin Schrodinger operator -u'' + Vu is at least the zero-potential gap lambda_2(0; alpha) - lambda_1(0; alpha), with equality if and only if V is constant almost everywhere. Together with the theorem of Andrews, Clutterbuck, and Hauer for alpha &gt;= -1/2, this settles the one-dimensional Robin fundamental gap comparison across all real couplings via a four-step argument combining a virial slope ceiling, uniform free sum-rule estimates, a two-dimensional Schur complement lower bound, and a convex two-crossing chord reduction.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "fundamental gap",
+    "Robin boundary conditions",
+    "Schrodinger operator",
+    "convex potential",
+    "negative coupling",
+    "Schur complement",
+    "Lean 4"
+  ],
+  "language": "eng"
+}

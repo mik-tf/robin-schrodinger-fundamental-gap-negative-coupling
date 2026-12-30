@@ -1,0 +1,6 @@
+=== 1. Exact Rational Verification (fractions.Fraction) ===
+  [PASS] Virial algebraic identity exact in Q
+  [PASS] Degree-19 Taylor ceiling 1.628736 < 1.7 and all 3 H > 5.76 branches exact in Q
+  [PASS] Sum-rule lb 0.232006 > 0.23 and Schur 1.8676 > 1.4479 exact in Q
+  [PASS] Discrete convex chord reduction exact in Q for V(x)=x^2, |x|
+ALL EXACT RATIONAL CHECKS PASSED

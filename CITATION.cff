@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite this article using these metadata."
+title: "The Fundamental Gap of One-Dimensional Robin Schrödinger Operators with Convex Potentials Across Negative Couplings"
+type: article
+authors:
+  - family-names: Perreault
+    given-names: Michaël
+    orcid: "https://orcid.org/0009-0003-0017-7658"
+    affiliation: Independent researcher
+date-released: 2026-12-30
+version: "1.0"
+repository-code: "https://github.com/mik-tf/robin-schrodinger-fundamental-gap-negative-coupling"
+license: CC-BY-4.0
+keywords:
+  - fundamental gap
+  - Robin boundary conditions
+  - Schrodinger operator
+  - convex potential
+  - negative coupling
+  - Schur complement
+  - Lean 4

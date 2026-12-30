@@ -1,0 +1,5 @@
+=== 2. High-Precision (50/140-Digit) Free Estimates, Airy Shooting & L^1 FEM Diagnostics ===
+  [PASS] 19-point b in [0.5, 100]: max(E2+b^2)=1.608533, max(G_free)=1.954057, min(H)=7.492606, min(X^2)=0.377762, min(raw Schur)=4.893345, G_free(100)=1.10712e-82 > 0
+  [PASS] 50-digit Airy shooting across 9 (b, a) pairs: lam1 <= E1-d, lam2 > E2-d, g(a) > G
+  [PASS] Non-affine L^1 convex FEM diagnostics (x^2, |x|, hinge, -sqrt(1-x^2), (1-x)^(-1/2)) exceed G across b in {0.51, 1, 2, 4}
+ALL HIGH-PRECISION MPMATH CHECKS PASSED

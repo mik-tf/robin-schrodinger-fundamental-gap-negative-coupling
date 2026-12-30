@@ -2,7 +2,9 @@
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-30. (DOI to be added)
+Version 1.0.1, 2026-12-30. (DOI: [10.5281/zenodo.25798694](https://doi.org/10.5281/zenodo.25798694))
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25798694.svg)](https://doi.org/10.5281/zenodo.25798694)
 
 For every real Robin parameter `alpha` (completing the destabilizing regime `alpha < -1/2` beyond Andrews, Clutterbuck, and Hauer) and every integrable convex potential `V` on `(-1, 1)`, the fundamental spectral gap `lambda_2(V; alpha) - lambda_1(V; alpha)` of `-u'' + V u` with symmetric Robin conditions `u'(-1) = alpha u(-1)` and `u'(1) = -alpha u(1)` satisfies `gap(V; alpha) >= gap(0; alpha)`, with equality if and only if `V` is constant almost everywhere.
 
@@ -40,7 +42,7 @@ make lean       # builds Lean 4.36.0 proofs and runs leanchecker
 
 ## Cite as
 
-Michaël Perreault, *The Fundamental Gap of One-Dimensional Robin Schrödinger Operators with Convex Potentials Across Negative Couplings*, research paper, version 1.0, 2026. See `CITATION.cff`.
+Michaël Perreault, *The Fundamental Gap of One-Dimensional Robin Schrödinger Operators with Convex Potentials Across Negative Couplings*, research paper, version 1.0.1, 2026. See `CITATION.cff`.
 
 ## Licenses
 

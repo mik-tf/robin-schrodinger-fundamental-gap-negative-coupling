@@ -29,7 +29,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 34L15 (primary); 35P15, 47E05, 81Q10 (secondary).
 
-*Version 1.0, 2026-12-30. A DOI will be assigned on archival release. Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-30. DOI: [doi:10.5281/zenodo.25798694](https://doi.org/10.5281/zenodo.25798694). Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 ```{=latex}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -383,7 +383,7 @@ The double-precision finite-element and numerical shooting scripts evaluate fini
 
 # Code and data {#sec.code}
 
-This archive contains the manuscript (`paper.md`), plain-language companion introduction (`intro/intro.md`), standalone Lean 4.36.0 proofs (`lean/`), zero-`libm` strict C99 interval certifier and 50-digit Python verification suite (`code/`, with wrappers in `c99_cert/` and `scripts/`), figure generation script (`figures/`), archived outputs (`results/`), and BibTeX bibliography (`references.bib`). The code and data are archived at https://github.com/mik-tf/robin-schrodinger-fundamental-gap-negative-coupling; the archived DOI is added in version 1.0.1.
+This archive contains the manuscript (`paper.md`), plain-language companion introduction (`intro/intro.md`), standalone Lean 4.36.0 proofs (`lean/`), zero-`libm` strict C99 interval certifier and 50-digit Python verification suite (`code/`, with wrappers in `c99_cert/` and `scripts/`), figure generation script (`figures/`), archived outputs (`results/`), and BibTeX bibliography (`references.bib`). The code and data are archived at https://github.com/mik-tf/robin-schrodinger-fundamental-gap-negative-coupling (DOI: 10.5281/zenodo.25798694).
 
 # Acknowledgements {#sec.ack .unnumbered}
 

@@ -25,7 +25,7 @@ header_title: "Tilting a sticky-walled quantum well"
 
 **Keywords.** Fundamental gap; quantum particle; Robin boundary conditions; convex potentials; negative coupling.
 
-*Version 1.0, 2026-12-30. A DOI will be assigned on archival release. This text is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-30. DOI: [doi:10.5281/zenodo.25798694](https://doi.org/10.5281/zenodo.25798694). This text is licensed under CC BY 4.0.*
 
 # The two lowest energy levels {#sec.tones}
 
